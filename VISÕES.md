@@ -37,7 +37,6 @@ Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de
 ...
 ### Quem são os agentes?
  Sócios, gerente de operações, office boys, usuário e o mercado(terceirizado).
-
 ### Quais são as informações trocadas entre agentes?
 O gerente recebe o pedido do usuário e passa esse pedido para os office boys separarem os produtos e realizarem as entregas.
 ### Quem contrata?
@@ -52,4 +51,6 @@ Existem algumas opções de pagamentos que são realizadas apenas pelo aplicativ
 A empresa possui os office boys que realizam a entrega dos produtos.
 ### Como as unidades da empresa agem?
 
+![Interface inicial do aplicativo](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/partyu-inicio.png)
 
+![Interface do aplicativo](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/partyu-app.png)
