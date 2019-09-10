@@ -32,7 +32,8 @@
 ### Como é o modelo organizacional?
 ...
 ### Quem são os agentes?
-...
+ Sócios, gerente de operações, office boys, usuário e o mercado(terceirizado).
+
 ### Quais são as informações trocadas entre agentes?
 ...
 ### Quem contrata?
