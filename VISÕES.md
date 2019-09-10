@@ -17,7 +17,7 @@
 - Serviço de planejamento e entrega de suprimentos para eventos/festas.
 
 ### Quanto demora desenvolver e entregar o produto/serviço?
--
+- O tempo pode variar dependendo da localização do cliente, mas a meta é em torno de 40 minutos.
 
 ### Qual a ordem de prioridade dos produtos/serviços segundo a demanda?
 ## STAKEHOLDERS:
