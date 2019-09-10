@@ -27,7 +27,8 @@
 ...
 ## PROCESSOS:
 ### Quais são os processos em que participa cada agente?
-...
+- Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de operações é quem administra os pedidos e passa os detalhes para os Office Boys. Os Office Boys são os que separa os pedidos e fazem as entregas.
+
 ### Como é o modelo organizacional?
 ...
 ### Quem são os agentes?
