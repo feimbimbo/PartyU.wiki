@@ -20,6 +20,8 @@
 - O tempo pode variar dependendo da localização do cliente, mas a meta é em torno de 40 minutos.
 
 ### Qual a ordem de prioridade dos produtos/serviços segundo a demanda?
+- Os primeiros a fazer as encomendas pelo aplicativo serão os primeiros a receber as entregas.
+
 ## STAKEHOLDERS:
 ### Como cada entidade (internas e externas à empresa) interage como elas interagem?
 ...
