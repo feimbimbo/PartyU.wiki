@@ -24,7 +24,10 @@
 
 ## STAKEHOLDERS:
 ### Como cada entidade (internas e externas à empresa) interage como elas interagem?
-...
+- **Clientes:** Informa suas preferências e informações e ao final do pedido, realiza o pagamento.
+- **Fornecedores:** Nós seremos clientes comuns dos supermercados, realizando a compra de acordo com o pedido do cliente.
+- **Funcionário (Office Boy):** Recebe a lista de compras com o endereço para entrega, vai ao mercado, realiza a compra e parte para a entrega. 
+- **Funcionário (Gerente):** Processa o pedido e repassa as informações para o Office Boy. 
 ## PROCESSOS:
 ### Quais são os processos em que participa cada agente?
 - Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de operações é quem administra os pedidos e passa os detalhes para os Office Boys. Os Office Boys são os que separa os pedidos e fazem as entregas.
