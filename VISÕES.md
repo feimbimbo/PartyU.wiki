@@ -6,7 +6,8 @@
 - O objetivo é proporcionar ao cliente a opção de se organizar e realizar um pequeno evento/festa com poucos cliques em seu smartphone.
 - Nós queremos oferecer comodidade e agilidade para os clientes, tornando a experiência de organizar um evento/festa em algo simples e prazeroso.
 ### Qual é a cadeia de valor da empresa?
-![](https://www.google.com/search?q=cadeia+de+valor+da+empresa&rlz=1C1GIWA_enBR701BR701&sxsrf=ACYBGNQNjJ5bWtMhweCII1XahjNrujRazg:1568151234618&tbm=isch&source=iu&ictx=1&fir=v3tIfuDrKH8-kM%253A%252CnceOMk0JoaD-XM%252C_&vet=1&usg=AI4_-kQBMdearWXSYBw0qLjDKfPyj2f40g&sa=X&ved=2ahUKEwjkoqzKmsfkAhX_K7kGHVknBXcQ_h0wGnoECAkQBQ#imgrc=t13atTRrkTvJuM:&vet=1)
+![Cadeia de valor](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/WhatsApp-Image-2019-09-10-at-18.11.16.jpeg)
+
 ### Como a empresa esta dividida (organograma)? Quem são os agentes?
 ![Organograma](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/organograma.jpg)
 ## PAPEIS CORPORATIVOS:
