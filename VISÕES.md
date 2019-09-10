@@ -12,7 +12,7 @@
 ![Organograma](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/organograma.jpg)
 ## PAPEIS CORPORATIVOS:
 ### Quais os papeis (responsabilidades) dos agentes dentro do cenário? (classifique nos níveis estratégico, gerencial e operacional)
-...
+Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de operações é quem administra os pedidos e passa os detalhes para os Office Boys. Os Office Boys são os que separa os pedidos e fazem as entregas.
 ## PRODUTOS E SERVIÇOS OFERECIDOS:
 ### Quais são os produtos/serviços oferecidos?
 - Serviço de planejamento e entrega de suprimentos para eventos/festas.
@@ -39,17 +39,17 @@
  Sócios, gerente de operações, office boys, usuário e o mercado(terceirizado).
 
 ### Quais são as informações trocadas entre agentes?
-...
+O gerente recebe o pedido do usuário e passa esse pedido para os office boys separarem os produtos e realizarem as entregas.
 ### Quem contrata?
-...
+O usuário.
 ### Quem oferece?
-...
+A empresa.
 ### Como paga?
-...
+Existem algumas opções de pagamentos que são realizadas apenas pelo aplicativo.
 ### Como negocia?
 ...
 ### Quem envia?
-...
+A empresa possui os office boys que realizam a entrega dos produtos.
 ### Como as unidades da empresa agem?
-...
+
 
