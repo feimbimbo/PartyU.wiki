@@ -5,3 +5,18 @@
 ### Qual é o objetivo da empresa? (missão – visão)
 - O objetivo é proporcionar ao cliente a opção de se organizar e realizar um pequeno evento/festa com poucos cliques em seu smartphone.
 - Nós queremos oferecer comodidade e agilidade para os clientes, tornando a experiência de organizar um evento/festa em algo simples e prazeroso.
+### Qual é a cadeia de valor da empresa?
+...
+### Como a empresa esta dividida (organograma)? Quem são os agentes?
+...
+## PAPEIS CORPORATIVOS:
+### Quais os papeis (responsabilidades) dos agentes dentro do cenário? (classifique nos níveis estratégico, gerencial e operacional)
+...
+## PRODUTOS E SERVIÇOS OFERECIDOS:
+### Quais são os produtos/serviços oferecidos?
+- Serviço de planejamento e entrega de suprimentos para eventos/festas.
+
+### Quanto demora desenvolver e entregar o produto/serviço?
+-
+
+### Qual a ordem de prioridade dos produtos/serviços segundo a demanda?
