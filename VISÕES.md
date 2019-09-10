@@ -34,7 +34,7 @@ Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de
 - Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de operações é quem administra os pedidos e passa os detalhes para os Office Boys. Os Office Boys são os que separa os pedidos e fazem as entregas.
 
 ### Como é o modelo organizacional?
-...
+Temos: Sócios > Gerente > Office Boys
 ### Quem são os agentes?
  Sócios, gerente de operações, office boys, usuário e o mercado(terceirizado).
 ### Quais são as informações trocadas entre agentes?
@@ -46,11 +46,11 @@ A empresa.
 ### Como paga?
 Existem algumas opções de pagamentos que são realizadas apenas pelo aplicativo.
 ### Como negocia?
-...
+Na verdade não há negociação, o preço só vai variar se os produtos estiverem em promoção.
 ### Quem envia?
 A empresa possui os office boys que realizam a entrega dos produtos.
 ### Como as unidades da empresa agem?
-
+Como já citado, temos os office boys que separam os produtos e entregam com suas motocicletas ou nossos automóveis(vans) que são usados em ocasiões em que o usuário faz um pedido grande.
 ![Interface inicial do aplicativo](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/partyu-inicio.png)
 
 ![Interface do aplicativo](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/partyu-app.png)
