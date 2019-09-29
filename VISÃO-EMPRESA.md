@@ -1,4 +1,3 @@
-# VISÃO EMPRESA
 ## ORGANIZAÇÃO
 ### Qual é o segmento do mercado em que a empresa atua?
 - Serviços de Logística.
