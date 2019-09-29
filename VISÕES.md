@@ -35,6 +35,36 @@ Usuário: Escolhe o serviço desejado, fornece os dados necessários e efetua o 
 - **Funcionário (Gerente):** Processa o pedido e repassa as informações para o Office Boy.
 ## Caso de uso PARTYU
 ![Caso de Uso](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/Caso-de-uso-DSII.jpeg)
+
+## Descrição do Cenário
+**Fluxo Principal de eventos**
+
+1: O caso de uso começa quando o cliente deseja realizar um evento.
+
+2: O cliente através da seu smartphone, informa qual tipo de serviço deseja.
+
+3: O sistema solicita quantidade de pessoas e localização do usuário.
+
+3.1: O cliente insere os dados necessários.
+
+3.2: O sistema confere se os dados são validos.
+
+4: O cliente escolhe a forma de pagamento.
+
+4.1: O sistema processa o pagamento, confirmando ou não o pedido.
+
+5: O Gerente de Operações recebe e repassa o pedido para o Office Boy pelo próprio aplicativo.
+
+5.1: Office Boy recebe pedido e sai com o veículo.
+
+6: Office Boy realiza compra em mercado parceiro de acordo com lista gerada pelo aplicativo.
+
+7: Office Boy efetua a entrega.
+
+7.1: Cliente recebe o pedido em casa, com opção de avaliar o serviço.
+
+8: O caso de uso termina.
+
 ## PROCESSOS:
 ### Quais são os processos em que participa cada agente?
 - Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de operações é quem administra os pedidos e passa os detalhes para os Office Boys. Os Office Boys são os que separa os pedidos e fazem as entregas.
