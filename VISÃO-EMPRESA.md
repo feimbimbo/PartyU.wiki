@@ -86,6 +86,10 @@ Na verdade não há negociação, o preço só vai variar se os produtos estiver
 A empresa possui os office boys que realizam a entrega dos produtos.
 ### Como as unidades da empresa agem?
 Como já citado, temos os office boys que separam os produtos e entregam com suas motocicletas ou nossos automóveis(vans) que são usados em ocasiões em que o usuário faz um pedido grande.
+## Telas do Aplicativo
+
 ![Interface inicial do aplicativo](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/partyu-inicio.png)
 
 ![Interface do aplicativo](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/partyu-app.png)
+
+![Checkout - Pagamento](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/partyu-app-checkout.png)
