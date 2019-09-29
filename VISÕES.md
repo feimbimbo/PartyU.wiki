@@ -12,7 +12,11 @@
 ![Organograma](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/organograma.jpg)
 ## PAPEIS CORPORATIVOS:
 ### Quais os papeis (responsabilidades) dos agentes dentro do cenário? (classifique nos níveis estratégico, gerencial e operacional)
-Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de operações é quem administra os pedidos e passa os detalhes para os Office Boys. Os Office Boys são os que separa os pedidos e fazem as entregas.
+Sócios: Verificam rentabilidade, avaliação dos serviços e produtividade dos outros agentes.
+Gerente de Operações: Recebem e processam os pedidos, ativando a participação dos Office Boys.
+Office Boy: Recebe o pedido, realiza a compra e conclui com a entrega.
+Mercado: O mercado atuará como terceirizado. Caso a negociação seja concluída com sucesso, apenas fará condições melhores no preço e forma de pagamento.
+Usuário: Escolhe o serviço desejado, fornece os dados necessários e efetua o pagamento.
 ## PRODUTOS E SERVIÇOS OFERECIDOS:
 ### Quais são os produtos/serviços oferecidos?
 - Serviço de planejamento e entrega de suprimentos para eventos/festas.
@@ -28,7 +32,9 @@ Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de
 - **Clientes:** Informa suas preferências e informações e ao final do pedido, realiza o pagamento.
 - **Fornecedores:** Nós seremos clientes comuns dos supermercados, realizando a compra de acordo com o pedido do cliente.
 - **Funcionário (Office Boy):** Recebe a lista de compras com o endereço para entrega, vai ao mercado, realiza a compra e parte para a entrega. 
-- **Funcionário (Gerente):** Processa o pedido e repassa as informações para o Office Boy. 
+- **Funcionário (Gerente):** Processa o pedido e repassa as informações para o Office Boy.
+## Caso de uso PARTYU
+![Caso de Uso](http://imbimbo.com.br/engebras/wp-content/uploads/2019/09/Caso-de-uso-DSII.jpeg)
 ## PROCESSOS:
 ### Quais são os processos em que participa cada agente?
 - Os sócios estão sempre analisando o trabalho de todos os agentes. O gerente de operações é quem administra os pedidos e passa os detalhes para os Office Boys. Os Office Boys são os que separa os pedidos e fazem as entregas.
